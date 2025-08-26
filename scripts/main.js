@@ -17,4 +17,6 @@ function rollDice() {
 
 	save.diceValues[0] = rollDie();
 	save.diceValues[1] = rollDie();
+
+	save.roundTotal += save.diceValues[0] + save.diceValues[1]
 }

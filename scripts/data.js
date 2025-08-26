@@ -1,6 +1,7 @@
 const save = {
 	round: 1,
 	rollsRemaining: 0,
+	roundTotal: 0,
 	diceValues: [0, 0],
 };
 

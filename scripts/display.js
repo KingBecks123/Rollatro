@@ -11,9 +11,9 @@ function updateDice() {
 function updateText() {
 	roundGoal = rules.roundGoals[save.round - 1];
 	currentRoll = save.diceValues[0] + save.diceValues[1];
-	rollsRemaining = save.rollsRemaining;
 
 	setText("Round Goal", `Round Goal: ${roundGoal}`);
 	setText("Current Roll", `Current Roll: ${currentRoll}`)
-	setText("Rolls Remaining", `Rolls Remaining: ${rollsRemaining}`)
+	setText("Rolls Remaining", `Rolls Remaining: ${save.rollsRemaining}`)
+	setText("Round Total", `Round Total: ${save.roundTotal}`)
 }
