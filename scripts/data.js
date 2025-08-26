@@ -12,3 +12,5 @@ const rules = {
 const references = {
 	dieFaces: ["⚀", "⚁", "⚂", "⚃", "⚄", "⚅"],
 };
+
+const clickSound = new Audio('audio/effects/basic-mouse-click.wav');

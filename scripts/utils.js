@@ -1,9 +1,19 @@
 let element = (elementId) => document.getElementById(elementId);
 
 function addClick(elementId, clickFunction) {
-	element(elementId).addEventListener("click", () =>
-		handleEvent(clickFunction),
+	element(elementId).addEventListener("click", () => {
+			playSound();
+			handleEvent(clickFunction);
+		}
 	);
+}
+
+function playSound() {
+    clickSound.currentTime = 0;
+    
+    clickSound.play().catch(error => {
+        console.error("Error playing sound:", error);
+    });
 }
 
 function handleEvent(event) {
