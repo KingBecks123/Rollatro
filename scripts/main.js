@@ -1,13 +1,17 @@
 window.addEventListener("DOMContentLoaded", () => handleEvent(init));
 
-function init() {
+async function init() {
+	await AudioEngine.initialize(soundsToLoad);
+
 	addClick("Roll Dice", rollDice);
 
-	save.remainingRolls = rules.baseRemainingRolls;
+	save.rollsRemaining = rules.baseRollsRemaining;
 }
 
 function rollDice() {
 	if (save.rollsRemaining === 0) return;
+
+	AudioEngine.play("Dice Roll");
 
 	save.rollsRemaining -= 1;
 
