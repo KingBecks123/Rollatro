@@ -7,7 +7,7 @@ const save = {
 
 const rules = {
 	baseRollsRemaining: 3,
-	roundGoals: [3, 6, 9],
+	roundGoals: [10, 15, 20, 25, 30, 35, 40],
 };
 
 const references = {
