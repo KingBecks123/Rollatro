@@ -19,11 +19,14 @@ function updateButtons() {
 }
 
 function updateText() {
+
 	roundGoal = rules.roundGoals[save.round - 1];
-	currentRoll = save.diceValues[0] + save.diceValues[1];
+
+	rollTotal = save.diceValues[0] + save.diceValues[1];
+	currentRoll = `${save.diceValues[0]} + ${save.diceValues[1]}`;
 
 	setText("Round Goal", `Round Goal: ${roundGoal}`);
-	setText("Current Roll", `Current Roll: ${currentRoll}`);
+	setText("Current Roll", `${currentRoll} = ${rollTotal}`);
 	setText("Rolls Remaining", `Rolls Remaining: ${save.rollsRemaining}`);
 	setText("Round Total", `Round Total: ${save.roundTotal}`);
 	setText("Current Round", `Round ${save.round}`)

@@ -1,6 +1,13 @@
 /* My color palette: https://lospec.com/palette-list/pico-8 */
+/* My font: https://fonts.google.com/specimen/WDXL+Lubrifont+TC */
+
+@font-face {
+	font-family: "Lubrifont";
+	src: url("fonts/WDXLLubrifontTC-Regular.ttf") format("truetype");
+}
 
 * {
+	font-family: "Lubrifont", serif;
 	font-size: 24px;
 	color: #FFF1E8;
 	background-color: #008751;
