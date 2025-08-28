@@ -16,6 +16,13 @@ function updateButtons() {
 	else {
 		element("Next Round").style.backgroundColor = '#83769C';
 	}
+
+	if (save.rollsRemaining) {
+		element("Roll Dice").style.backgroundColor = '#1D2B53';
+	}
+	else {
+		element("Roll Dice").style.backgroundColor = '#83769C';
+	}
 }
 
 function updateText() {

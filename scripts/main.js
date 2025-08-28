@@ -7,6 +7,8 @@ async function init() {
 	addClick("Next Round", nextRound);
 
 	save.rollsRemaining = rules.baseRollsRemaining;
+
+	updateDisplay()
 }
 
 function rollDice() {
